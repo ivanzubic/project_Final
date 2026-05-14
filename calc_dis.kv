@@ -1,0 +1,174 @@
+#:kivy 2.1.0
+
+<MyLayout>
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+        TextInput:
+            font_name: "OpenDyslexic-BoldItalic.otf"
+            id: calc_input
+            text:"0"
+            halign:"right"
+            font_size: 60
+            size_hint: (1, .25)
+        GridLayout:
+            cols:4
+            rows:5
+            
+            #Prvi red
+            Button:
+                id: percent
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"%"
+                font_size:34
+                on_press: root.percent()
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
+            Button:
+                id: clear_all
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"CE"
+                font_size:34
+                on_press: root.clear_all()
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
+            Button:
+                id: clear
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"C"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.clear()
+                background_color: (17/255, 126/255, 140/255, 1)
+            Button:
+                id: divide
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"/"
+                font_size:34
+                on_press: root.divide()
+                size_hint: (1, .2)   
+                background_color: (17/255, 126/255, 140/255, 1)
+            
+            #Drugi red
+            Button:
+                text:"7"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)  
+                on_press: root.button_press(7)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"8"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(8)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"9"
+                font_size:34
+                font_name: "OpenDyslexic-Regular.otf"
+                size_hint: (1, .2)
+                on_press: root.button_press(9)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                id: multiply
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"*"
+                font_size:34
+                on_press: root.multiply()
+                size_hint: (1, .2)  
+                background_color: (17/255, 126/255, 140/255, 1)
+           
+            #Treći red
+            Button:
+                text:"4"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(4) 
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"5"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(5)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"6"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(6)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                id: minus
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"-"
+                font_size:34
+                on_press: root.button_press("-")
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
+            
+            #Četvrti red
+            Button:
+                text:"1"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(1)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"2"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(2)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"3"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(3)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                text:"+"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                on_press: root.button_press("+")
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
+           
+            #Peti red
+            Button:
+                text:"speak"
+                font_name: "OpenDyslexic-Regular.otf"   
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.speak(root.ids.calc_input.text)
+                background_color: (17/255, 126/255, 140/255, 1)
+            Button:
+                text:"0"
+                font_name: "OpenDyslexic-Regular.otf"
+                font_size:34
+                size_hint: (1, .2)
+                on_press: root.button_press(0)
+                background_color: (203/255, 212/255, 30/255, 1)
+            Button:
+                id: decimal
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"."
+                font_size:34
+                on_press: root.button_press(".")
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
+            Button:
+                id: equals
+                font_name: "OpenDyslexic-Regular.otf"
+                text:"="
+                font_size:34
+                on_press: root.equals()
+                size_hint: (1, .2)
+                background_color: (17/255, 126/255, 140/255, 1)
